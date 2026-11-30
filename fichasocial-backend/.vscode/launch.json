@@ -1,0 +1,26 @@
+{
+  // Botones para levantar el backend desde "Ejecutar y depurar" (Ctrl+Shift+D)
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Backend (MySQL)",
+      "request": "launch",
+      "mainClass": "cl.duoc.fichasocial.FichaSocialApplication",
+      "projectName": "fichasocial-backend",
+      "env": {
+        // si tu MySQL tiene clave, escribela aqui
+        "DB_USER": "root",
+        "DB_PASSWORD": ""
+      }
+    },
+    {
+      "type": "java",
+      "name": "Backend sin MySQL (H2 en memoria)",
+      "request": "launch",
+      "mainClass": "cl.duoc.fichasocial.FichaSocialApplication",
+      "projectName": "fichasocial-backend",
+      "args": "--spring.profiles.active=h2"
+    }
+  ]
+}

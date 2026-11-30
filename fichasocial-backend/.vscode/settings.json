@@ -1,0 +1,9 @@
+{
+  // Importa solo los cambios del pom.xml sin preguntar
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "disabled",
+  "files.encoding": "utf8",
+  "files.exclude": {
+    "**/target": true
+  }
+}

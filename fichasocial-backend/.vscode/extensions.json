@@ -1,0 +1,7 @@
+{
+  // Al abrir la carpeta, VS Code ofrece instalar estas extensiones
+  "recommendations": [
+    "vscjava.vscode-java-pack",
+    "vmware.vscode-boot-dev-pack"
+  ]
+}
